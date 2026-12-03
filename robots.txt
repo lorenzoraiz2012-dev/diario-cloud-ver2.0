@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lorenzoraiz2012-dev.github.io/diario-cloud-ver2.0/sitemap.xml
